@@ -1,0 +1,15 @@
+**Welcome to Maya's Personal Project!**
+***
+
+<img src="https://github.com/Homestead-High-School/personal-project-graupma/assets/163141360/5ba3b646-ff20-445e-a095-ed485403b6f6" width="250" height="250">
+
+| **Week 1**| [Notes](https://docs.google.com/document/d/1wYEkX2iQ3X0xcFkJEyQwvxE9Sm4TToLpkzDNuHT8boU/edit?usp=sharing) |
+|-----------|------------|
+
+| **Day**           | **Summary**       |
+| ------------- | ------------- |
+| 1 (5/14) | Learned how to format Github wiki and created a plan of what to make and what we need to learn for UNO|
+| 2  | weeeeeeeeeee  |
+
+
+
