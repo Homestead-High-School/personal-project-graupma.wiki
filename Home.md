@@ -9,7 +9,8 @@
 | **Day**           | **Summary**       |
 | ------------- | ------------- |
 | 1 (5/14) | Learned how to format Github wiki and created a plan of what to make and what we need to learn for UNO|
-| 2  | Did research on on how to add images and started to set up our computers to work together  |
+| 2  (5/15) | Did research on on how to add images and started to set up our computers to work together  |
+| 3 (5/16) | Set up our computers with VS code and github and so we could work together |
 
 
 
