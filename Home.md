@@ -9,6 +9,9 @@
 | **Week 1**| [Notes](https://docs.google.com/document/d/1wYEkX2iQ3X0xcFkJEyQwvxE9Sm4TToLpkzDNuHT8boU/edit?usp=sharing) |Our biggest roadblock so far has been software where the computers take forever to set up or do anything. We're pretty on track to reach our goal and I think we'll make it. |
 
 
+***
+
+
 | **Day**           | **Summary**       |
 | ------------- | ------------- |
 | 1 (5/14) | Learned how to format Github wiki and created a plan of what to make and what we need to learn for UNO|
