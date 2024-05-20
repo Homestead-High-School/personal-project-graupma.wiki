@@ -3,8 +3,11 @@
 
 <img src="https://github.com/Homestead-High-School/personal-project-graupma/assets/163141360/5ba3b646-ff20-445e-a095-ed485403b6f6" width="250" height="250">
 
-| **Week 1**| [Notes](https://docs.google.com/document/d/1wYEkX2iQ3X0xcFkJEyQwvxE9Sm4TToLpkzDNuHT8boU/edit?usp=sharing) |
-|-----------|------------|
+
+|**Week**|**Notes**|**Summary**|
+|----|-----|-----------|
+| **Week 1**| [Notes](https://docs.google.com/document/d/1wYEkX2iQ3X0xcFkJEyQwvxE9Sm4TToLpkzDNuHT8boU/edit?usp=sharing) |Our biggest roadblock so far has been software where the computers take forever to set up or do anything. We're pretty on track to reach our goal and I think we'll make it. |
+
 
 | **Day**           | **Summary**       |
 | ------------- | ------------- |
