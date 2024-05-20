@@ -1,8 +1,7 @@
-**Welcome to Maya's Personal Project!**
+**Welcome to Maya and Leila's Personal Project!**
 ***
 
-<img src="https://github.com/Homestead-High-School/personal-project-graupma/assets/163141360/5ba3b646-ff20-445e-a095-ed485403b6f6" width="250" height="250">
-
+<img src="https://github.com/Homestead-High-School/personal-project-graupma/assets/163141360/5ba3b646-ff20-445e-a095-ed485403b6f6" width="325" height="400">
 
 |**Week**|**Notes**|**Summary**|
 |----|-----|-----------|
