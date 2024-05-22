@@ -18,6 +18,7 @@
 | 3 (5/16) | Set up our computers with VS code and github and so we could work together |
 | 4 (5/17) | Set up Github and then started working on the game, creating Card class and variables|
 | 5 (5/21) | Tested the cards being created, created a bunch of helper methods |
+| 6 (5/22) | Started working on the main methods for the game |
 
 
 
