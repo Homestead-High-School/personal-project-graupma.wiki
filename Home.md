@@ -21,7 +21,8 @@
 | 6 (5/22) | Started working on the main methods for the game |
 | 7 (5/28) | Finished Main.java, created more helper methods, and finished the draft of the 'play' method |
 | 8 (5/29) | Made it into a two player game and finished play method, created more helper methods and began testing|
-| 9 (5/30) | Tested and fixed bugs as well as began adding images |
+| 9 (5/30) | Tested and fixed bugs as well as attempted to add images |
+| 10 (5/31) | Created presentation and tried to add images| 
 
 
 
